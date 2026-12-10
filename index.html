@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mac Store — Buy MacBook Air and MacBook Pro</title>
+<meta name="description" content="Shop MacBook Air and MacBook Pro. Choose your finish, memory and storage. Free delivery and 14-day returns.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.className='js';</script>
+</head>
+<body>
+
+<div class="promo">Free delivery on every order &middot; 14-day returns &middot; <a href="#support">See details</a></div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="Mac Store home"><span class="logo-mark"></span>Mac Store</a>
+    <nav class="links" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#compare">Compare</a>
+      <a href="#why">Why Mac</a>
+      <a href="#support">Support</a>
+    </nav>
+    <button class="bag-btn" id="bagBtn" aria-label="Open bag">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>
+      <span class="badge" id="bagCount" hidden>0</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow rv">MacBook Pro</p>
+    <h1 class="rv">Power that travels.<br>Design that disappears.</h1>
+    <p class="hero-sub rv">Apple silicon, a stunning display and all-day battery life. Pick your finish, memory and storage, and we deliver it free.</p>
+    <div class="cta rv">
+      <button class="btn" data-open="pro14">Buy MacBook Pro</button>
+      <a class="link" href="#compare">Compare all models &rsaquo;</a>
+    </div>
+    <img class="hero-img rv" src="img/pro14-spaceblack.jpg" width="1200" height="1000" alt="MacBook Pro 14-inch in Space Black">
+  </section>
+
+  <section class="tiles">
+    <article class="tile rv">
+      <p class="eyebrow">MacBook Air</p>
+      <h2>Light. Fast. Airy.</h2>
+      <p class="tile-sub">From <span id="airFrom"></span></p>
+      <div class="cta"><button class="btn" data-open="air13">Buy</button><button class="link-btn" data-open="air15">Air 15&Prime; &rsaquo;</button></div>
+      <img src="img/air13-skyblue.jpg" width="1200" height="1000" loading="lazy" alt="MacBook Air 13-inch in Sky Blue">
+    </article>
+    <article class="tile rv">
+      <p class="eyebrow">MacBook Pro</p>
+      <h2>Built for the extreme.</h2>
+      <p class="tile-sub">From <span id="proFrom"></span></p>
+      <div class="cta"><button class="btn" data-open="pro16">Buy</button><button class="link-btn" data-open="pro14">Pro 14&Prime; &rsaquo;</button></div>
+      <img src="img/pro16-silver.jpg" width="1200" height="1000" loading="lazy" alt="MacBook Pro 16-inch in Silver">
+    </article>
+  </section>
+
+  <section class="shop" id="shop">
+    <div class="sec-head rv">
+      <h2>Shop MacBook.</h2>
+      <p>Choose your model, then make it yours.</p>
+    </div>
+    <div class="chips rv" role="tablist" aria-label="Filter">
+      <button class="chip on" data-filter="all" role="tab">All</button>
+      <button class="chip" data-filter="air" role="tab">MacBook Air</button>
+      <button class="chip" data-filter="pro" role="tab">MacBook Pro</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="perks">
+    <div class="perk rv"><span class="ico">&#9679;</span><h3>Free delivery</h3><p>Every order ships free and arrives in 2&ndash;4 days.</p></div>
+    <div class="perk rv"><span class="ico">&#9679;</span><h3>14-day returns</h3><p>Not in love with it? Send it back, no questions.</p></div>
+    <div class="perk rv"><span class="ico">&#9679;</span><h3>1-year warranty</h3><p>Hardware coverage included with every Mac.</p></div>
+    <div class="perk rv"><span class="ico">&#9679;</span><h3>Pay monthly</h3><p>Spread the cost over 12 months at 0% interest.</p></div>
+  </section>
+
+  <section class="compare" id="compare">
+    <div class="sec-head rv">
+      <h2>Which MacBook is right for you?</h2>
+      <p>Compare the lineup side by side.</p>
+    </div>
+    <div class="table-wrap rv">
+      <table>
+        <thead>
+          <tr><th></th><th>MacBook Air 13&Prime;</th><th>MacBook Air 15&Prime;</th><th>MacBook Pro 14&Prime;</th><th>MacBook Pro 16&Prime;</th></tr>
+        </thead>
+        <tbody id="cmpBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="why-in">
+      <div class="sec-head light rv">
+        <h2>Why Mac.</h2>
+        <p>Hardware, silicon and software, designed together.</p>
+      </div>
+      <div class="stats">
+        <div class="stat rv"><strong>Apple<br>silicon</strong><p>Fast, efficient chips that keep up with whatever you throw at them.</p></div>
+        <div class="stat rv"><strong>18&ndash;24<small> hrs</small></strong><p>Up to a full day of battery life, depending on the model.</p></div>
+        <div class="stat rv"><strong>Liquid<br>Retina</strong><p>Bright, colour-accurate displays, with XDR on every Pro.</p></div>
+        <div class="stat rv"><strong>0<small> fans</small></strong><p>MacBook Air is completely silent, whatever you are doing.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="support" id="support">
+    <div class="sec-head rv">
+      <h2>Delivery, returns &amp; warranty.</h2>
+      <p>Everything you need to know before you buy.</p>
+    </div>
+    <div class="faq rv">
+      <details open><summary>How fast will my MacBook arrive?</summary><p>Orders ship within one business day and arrive in 2&ndash;4 days. Delivery is always free, and you get tracking by email.</p></details>
+      <details><summary>Can I return it?</summary><p>Yes. You have 14 days from delivery to return your MacBook in its original condition for a full refund.</p></details>
+      <details><summary>What does the warranty cover?</summary><p>Every MacBook includes a one-year limited hardware warranty and 90 days of technical support.</p></details>
+      <details><summary>Can I pay monthly?</summary><p>You can split any order into 12 equal monthly payments at 0% interest at checkout.</p></details>
+      <details><summary>Is this a real store?</summary><p>This is a demo storefront. No payment is taken and no order is placed. Prices and specifications are sample values.</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p>Demo storefront. Apple, MacBook, MacBook Air, MacBook Pro and Apple silicon are trademarks of Apple Inc. Product images belong to Apple Inc. This site is not affiliated with or endorsed by Apple. Prices and specifications shown are sample values.</p>
+    <p class="copy">&copy; 2026 Mac Store</p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Product options" aria-hidden="true">
+  <button class="x" data-close aria-label="Close">&times;</button>
+  <div class="m-body" id="mBody"></div>
+</div>
+
+<aside class="drawer" id="drawer" aria-label="Shopping bag" aria-hidden="true">
+  <div class="d-head"><h2>Bag</h2><button class="x-flat" data-close aria-label="Close bag">&times;</button></div>
+  <div class="d-items" id="dItems"></div>
+  <div class="d-foot" id="dFoot"></div>
+</aside>
+
+<div class="modal narrow" id="checkout" role="dialog" aria-modal="true" aria-label="Checkout" aria-hidden="true">
+  <button class="x" data-close aria-label="Close">&times;</button>
+  <div class="m-body single" id="coBody"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
